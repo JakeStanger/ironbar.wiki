@@ -2,7 +2,7 @@
 
 Shows all current Sway workspaces. Clicking a workspace changes focus to it.
 
-![Screenshot]()
+![Screenshot showing workspaces widget using custom icons with browser workspace focused](https://user-images.githubusercontent.com/5057870/184540156-26cfe4ec-ab8d-4e0f-a883-8b641025366b.png)
 
 ## Configuration
 
