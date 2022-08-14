@@ -4,7 +4,7 @@ Displays one or more labels containing system information.
 
 Separating information across several labels allows for styling each one independently.
 
-![Screenshot]()
+![Screenshot showing sysinfo widget with cpu and memory percentages, both using custom icons.](https://user-images.githubusercontent.com/5057870/184540105-d3a89f32-46a5-4968-916f-a7968de86bc5.png)
 
 ## Configuration
 
