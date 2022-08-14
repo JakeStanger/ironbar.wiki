@@ -8,9 +8,10 @@ Shows all current Sway workspaces. Clicking a workspace changes focus to it.
 
 > Type: `workspaces`
 
-| Name       | Type                  | Default | Description                                                                                                          |
-|------------|-----------------------|---------|----------------------------------------------------------------------------------------------------------------------|
-| `name_map` | `Map<string, string>` | `{}`    | A map of actual workspace names to their display labels. Workspaces use their actual name if not present in the map. |
+| Name           | Type                  | Default | Description                                                                                                          |
+|----------------|-----------------------|---------|----------------------------------------------------------------------------------------------------------------------|
+| `name_map`     | `Map<string, string>` | `{}`    | A map of actual workspace names to their display labels. Workspaces use their actual name if not present in the map. |
+| `all_monitors` | `boolean`             | `false` | Whether to display workspaces from all monitors. When `false`, only shows workspaces on the current monitor.         |
 
 <details>
 <summary>JSON</summary>
@@ -24,7 +25,8 @@ Shows all current Sway workspaces. Clicking a workspace changes focus to it.
         "1": "",
         "2": "",
         "3": ""
-      }
+      },
+      "all_monitors": false
     }
   ]
 }
@@ -38,11 +40,13 @@ Shows all current Sway workspaces. Clicking a workspace changes focus to it.
 ```toml
 [[right]]
 type = "workspaces"
+all_monitors = false
 
 [[right.name_map]]
 1 = ""
 2 = ""
 3 = ""
+
 ```
 
 </details>
@@ -57,6 +61,7 @@ right:
       1: ""
       2: ""
       3: ""
+    all_monitors: false
 ```
 
 </details>
@@ -71,6 +76,7 @@ right:
       type = "script"
       path = "/home/jake/.local/bin/phone-battery"
       interval = 5000
+      all_monitors = false
     }
   ]
 }
