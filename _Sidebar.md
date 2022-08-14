@@ -6,6 +6,7 @@
 # Modules
 
 - [Clock](clock)
+- [Focused](focused)
 - [Launcher](launcher)
 - [MPD](mpd)
 - [Script](script)
