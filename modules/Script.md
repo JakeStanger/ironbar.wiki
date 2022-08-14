@@ -1,8 +1,6 @@
 # Script
 
-Executes a script and shows the result of `stdout`
-
-![Screenshot]()
+Executes a script and shows the result of `stdout` on a label.
 
 ## Configuration
 
