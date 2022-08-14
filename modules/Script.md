@@ -1,6 +1,7 @@
 # Script
 
 Executes a script and shows the result of `stdout` on a label.
+Supports pango markup.
 
 ## Configuration
 
