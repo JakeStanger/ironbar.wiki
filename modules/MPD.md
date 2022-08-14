@@ -1,0 +1,124 @@
+# MPD
+
+Displays currently playing song from MPD.
+Clicking on the widget opens a popout displaying info about the current song, album art
+and playback controls.
+
+![Screenshot]()
+
+## Configuration
+
+> Type: `mpd`
+
+|              | Type     | Default                      | Description                                                           |
+|--------------|----------|------------------------------|-----------------------------------------------------------------------|
+| `host`       | `string` | `localhost:6600`             | TCP or Unix socket for the MPD server.                                |
+| `format`     | `string` | `{icon} {title} / {artist}`  | Format string for the widget. More info below.                        |
+| `icon_play`  | `string` | ``                          | Icon to show when playing.                                            |
+| `icon_pause` | `string` | ``                          | Icon to show when paused.                                             |
+| `music_dir`  | `string` | `$HOME/Music`                | Path to MPD server's music directory on disc. Required for album art. |
+
+<details>
+<summary>JSON</summary>
+
+```json
+{
+  "left": [
+    {
+      "type": "mpd",
+      "format": "{icon} {title} / {artist}",
+      "icon_play": "",
+      "icon_pause": "",
+      "music_dir": "/home/jake/Music"
+    }
+  ]
+}
+```
+
+</details>
+
+<details>
+<summary>TOML</summary>
+
+```toml
+[[left]]
+type = "mpd"
+format = "{icon} {title} / {artist}"
+icon_play = ""
+icon_pause = ""
+music_dir = "/home/jake/Music"
+```
+
+</details>
+
+<details>
+<summary>YAML</summary>
+
+```yaml
+left:
+  - type: "mpd"
+    format: "{icon} {title} / {artist}"
+    icon_play: ""
+    icon_pause: ""
+    music_dir: "/home/jake/Music"
+```
+
+</details>
+
+<details>
+<summary>Corn</summary>
+
+```
+{
+  left = [
+    {
+      type = "mpd"
+      format = "{icon} {title} / {artist}"
+      icon_play = ""
+      icon_pause = ""
+      music_dir = "/home/jake/Music"
+    }
+ ]
+}
+```
+
+</details>
+
+### Formatting Tokens
+
+The following tokens can be used in the `format` config option,
+and will be replaced with values from the currently playing track.
+
+| Token        | Description                        |
+|--------------|------------------------------------|
+| `{icon}`     | Either `icon_play` or `icon_pause` |
+| `{title}`    | Title                              |
+| `{album}`    | Album name                         |
+| `{artist}`   | Artist name                        |
+| `{date}`     | Release date                       |
+| `{track}`    | Track number                       |
+| `{disc}`     | Disc number                        |
+| `{genre}`    | Genre                              |
+| `{duration}` | Duration in `mm:ss`                |
+| `{elapsed}`  | Time elapsed in `mm:ss`            |
+
+## Styling
+
+| Selector                               | Description                              |
+|----------------------------------------|------------------------------------------|
+| `#mpd`                                 | Tray widget button                       |
+| `#popup-mpd`                           | Popup box                                |
+| `#popup-mpd #album-art`                | Album art image inside popup box         |
+| `#popup-mpd #title`                    | Track title container inside popup box   |
+| `#popup-mpd #title .icon`              | Track title icon label inside popup box  |
+| `#popup-mpd #title .label`             | Track title label inside popup box       |
+| `#popup-mpd #album`                    | Track album container inside popup box   |
+| `#popup-mpd #album .icon`              | Track album icon label inside popup box  |
+| `#popup-mpd #album .label`             | Track album label inside popup box       |
+| `#popup-mpd #artist`                   | Track artist container inside popup box  |
+| `#popup-mpd #artist .icon`             | Track artist icon label inside popup box |
+| `#popup-mpd #artist .label`            | Track artist label inside popup box      |
+| `#popup-mpd #controls`                 | Controls container inside popup box      |
+| `#popup-mpd #controls #btn-prev`       | Previous button inside popup box         |
+| `#popup-mpd #controls #btn-play-pause` | Play/pause button inside popup box       |
+| `#popup-mpd #controls #btn-next`       | Next button inside popup box             |
