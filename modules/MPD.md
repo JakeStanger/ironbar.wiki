@@ -4,7 +4,7 @@ Displays currently playing song from MPD.
 Clicking on the widget opens a popout displaying info about the current song, album art
 and playback controls.
 
-![Screenshot]()
+![Screenshot showing MPD widget with track playing with popout open](https://user-images.githubusercontent.com/5057870/184539664-a8f3ad5b-69c0-492d-a27d-82303c09a347.png)
 
 ## Configuration
 
