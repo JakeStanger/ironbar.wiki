@@ -3,7 +3,8 @@
 Displays the current date and time. 
 Clicking on the widget opens a popup with the time and a calendar.
 
-![Screenshot of clock widget with popup open](https://user-images.githubusercontent.com/5057870/184510222-d68c5799-4e8b-4811-bd56-1b44c0c9fdba.png)
+![Screenshot of clock widget with popup open](https://user-images.githubusercontent.com/5057870/184540521-2278bdec-9742-46f0-9ac2-58a7b6f6ea1d.png)
+
 
 ## Configuration
 
