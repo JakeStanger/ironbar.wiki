@@ -1,5 +1,3 @@
-# Clock
-
 Displays the title and/or icon of the currently focused window.
 
 ![](Screenshot)

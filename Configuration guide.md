@@ -1,5 +1,3 @@
-# Configuration guide
-
 By default, you get a single bar at the bottom of all your screens.
 To change that, you'll unsurprisingly need a config file.
 

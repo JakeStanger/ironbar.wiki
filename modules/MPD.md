@@ -1,5 +1,3 @@
-# MPD
-
 Displays currently playing song from MPD.
 Clicking on the widget opens a popout displaying info about the current song, album art
 and playback controls.

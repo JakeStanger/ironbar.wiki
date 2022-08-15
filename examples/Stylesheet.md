@@ -1,5 +1,3 @@
-# Example stylesheet
-
 The below example is a full stylesheet for all modules:
 
 ```css

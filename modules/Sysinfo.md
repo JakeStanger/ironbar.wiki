@@ -1,5 +1,3 @@
-# Sysinfo
-
 Displays one or more labels containing system information. 
 
 Separating information across several labels allows for styling each one independently.

@@ -1,5 +1,3 @@
-# Clock
-
 Displays the current date and time. 
 Clicking on the widget opens a popup with the time and a calendar.
 
