@@ -137,4 +137,8 @@ The below example is a full stylesheet for all modules:
 #popup-clock #calendar:selected {
     background-color: #6699cc;
 }
+
+#focused {
+    color: white;
+}
 ```

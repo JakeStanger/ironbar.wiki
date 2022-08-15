@@ -1,3 +1,8 @@
+# Guides
+
+- [Configuration guide](configuration-guide)
+- [Styling guide](styling-guide)
+
 # Examples
 
 - [Config](config)

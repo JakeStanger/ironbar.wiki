@@ -1,12 +1,163 @@
-The below config shows a module of each type being used, with a config for 3 separate monitors.
+The below config shows a module of each type being used.
 
 The Corn format makes heavy use of variables 
-to show how module configs can be easily referenced to reduce config length.
+to show how module configs can be easily referenced to improve readability 
+and reduce config length when using multiple bars.
+
+<details>
+<summary>JSON</summary>
+
+```json
+{
+  "left": [
+    {
+      "all_monitors": false,
+      "name_map": {
+        "1": "ﭮ",
+        "2": "",
+        "3": "",
+        "Code": "",
+        "Games": ""
+      },
+      "type": "workspaces"
+    },
+    {
+      "favorites": [
+        "firefox",
+        "discord",
+        "Steam"
+      ],
+      "icon_theme": "Paper",
+      "show_icons": true,
+      "show_names": false,
+      "type": "launcher"
+    }
+  ],
+  "right": [
+    {
+      "music_dir": "/home/jake/Music",
+      "type": "mpd"
+    },
+    {
+      "host": "chloe:6600",
+      "type": "mpd"
+    },
+    {
+      "path": "/home/jake/bin/phone-battery",
+      "type": "script"
+    },
+    {
+      "format": [
+        "{cpu-percent}% ",
+        "{memory-percent}% "
+      ],
+      "type": "sys-info"
+    },
+    {
+      "type": "clock"
+    }
+  ]
+}
+```
+
+</details>
+
+<details>
+<summary>TOML</summary>
+
+```toml
+[[left]]
+all_monitors = false
+type = 'workspaces'
+
+[left.name_map]
+1 = 'ﭮ'
+2 = ''
+3 = ''
+Code = ''
+Games = ''
+
+[[left]]
+icon_theme = 'Paper'
+show_icons = true
+show_names = false
+type = 'launcher'
+favorites = [
+    'firefox',
+    'discord',
+    'Steam',
+]
+
+[[right]]
+music_dir = '/home/jake/Music'
+type = 'mpd'
+
+[[right]]
+host = 'chloe:6600'
+type = 'mpd'
+
+[[right]]
+path = '/home/jake/bin/phone-battery'
+type = 'script'
+
+[[right]]
+type = 'sys-info'
+format = [
+    '{cpu-percent}% ',
+    '{memory-percent}% ',
+]
+
+[[right]]
+type = 'clock'
+```
+
+</details>
+
+<details>
+<summary>YAML</summary>
+
+```yaml
+---
+left:
+  - all_monitors: false
+    name_map:
+      "1": ﭮ
+      "2": 
+      "3": 
+      Code: 
+      Games: 
+    type: workspaces
+  - favorites:
+      - firefox
+      - discord
+      - Steam
+    icon_theme: Paper
+    show_icons: true
+    show_names: false
+    type: launcher
+right:
+  - music_dir: /home/jake/Music
+    type: mpd
+  - host: "chloe:6600"
+    type: mpd
+  - path: /home/jake/bin/phone-battery
+    type: script
+  - format:
+      - "{cpu-percent}% "
+      - "{memory-percent}% "
+    type: sys-info
+  - type: clock
+```
+</details>
+
+<details>
+<summary>Corn</summary>
 
 ```corn
 let {
     $workspaces = {
         type = "workspaces"
+        all_monitors = false
         name_map = {
             1 = "ﭮ"
             2 = ""
@@ -44,11 +195,8 @@ let {
     $right = [ $mpd_local $mpd_server $phone_battery $sys_info $clock ]
 }
 in {
-    monitors = [
-        { left = $left right = $right }
-        // redefine right for center mon as we want icon tray
-        { left = $left right = [ $mpd_local $mpd_server $phone_battery $sys_info $tray $clock ] }
-        { left = $left right = $right }
-    ]
+    left = $left 
+    right = $right
 }
 ```
+</details>
