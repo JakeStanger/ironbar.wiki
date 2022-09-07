@@ -144,8 +144,6 @@ monitors:
 <details>
 <summary>Corn</summary>
 
-> ⚠️ Corn does not yet support hyphens in keys. You might not be able to use this feature.
-
 ```
 {
   monitors.DP-1.left = []
@@ -234,8 +232,6 @@ monitors:
 
 <details>
 <summary>Corn</summary>
-
-> ⚠️ Corn does not yet support hyphens in keys. You might not be able to use this feature.
 
 ```
 {
