@@ -8,13 +8,13 @@ and playback controls.
 
 > Type: `mpd`
 
-|              | Type     | Default                      | Description                                                           |
-|--------------|----------|------------------------------|-----------------------------------------------------------------------|
-| `host`       | `string` | `localhost:6600`             | TCP or Unix socket for the MPD server.                                |
-| `format`     | `string` | `{icon} {title} / {artist}`  | Format string for the widget. More info below.                        |
-| `icon_play`  | `string` | ``                          | Icon to show when playing.                                            |
-| `icon_pause` | `string` | ``                          | Icon to show when paused.                                             |
-| `music_dir`  | `string` | `$HOME/Music`                | Path to MPD server's music directory on disc. Required for album art. |
+|               | Type     | Default                      | Description                                                           |
+|---------------|----------|------------------------------|-----------------------------------------------------------------------|
+| `host`        | `string` | `localhost:6600`             | TCP or Unix socket for the MPD server.                                |
+| `format`      | `string` | `{icon} {title} / {artist}`  | Format string for the widget. More info below.                        |
+| `icons.play`  | `string` | ``                          | Icon to show when playing.                                            |
+| `icons.pause` | `string` | ``                          | Icon to show when paused.                                             |
+| `music_dir`   | `string` | `$HOME/Music`                | Path to MPD server's music directory on disc. Required for album art. |
 
 <details>
 <summary>JSON</summary>
@@ -25,8 +25,10 @@ and playback controls.
     {
       "type": "mpd",
       "format": "{icon} {title} / {artist}",
-      "icon_play": "",
-      "icon_pause": "",
+      "icons": {
+        "play": "",
+        "pause": ""
+      },
       "music_dir": "/home/jake/Music"
     }
   ]
@@ -42,9 +44,11 @@ and playback controls.
 [[left]]
 type = "mpd"
 format = "{icon} {title} / {artist}"
-icon_play = ""
-icon_pause = ""
 music_dir = "/home/jake/Music"
+
+[[left.icons]]
+play = ""
+pause = ""
 ```
 
 </details>
@@ -56,8 +60,9 @@ music_dir = "/home/jake/Music"
 left:
   - type: "mpd"
     format: "{icon} {title} / {artist}"
-    icon_play: ""
-    icon_pause: ""
+    icons:
+      play: ""
+      pause: ""
     music_dir: "/home/jake/Music"
 ```
 
@@ -72,8 +77,8 @@ left:
     {
       type = "mpd"
       format = "{icon} {title} / {artist}"
-      icon_play = ""
-      icon_pause = ""
+      icons.play = ""
+      icons.pause = ""
       music_dir = "/home/jake/Music"
     }
  ]
@@ -85,20 +90,20 @@ left:
 ### Formatting Tokens
 
 The following tokens can be used in the `format` config option,
-and will be replaced with values from the currently playing track.
+and will be replaced with values from the currently playing track:
 
-| Token        | Description                        |
-|--------------|------------------------------------|
-| `{icon}`     | Either `icon_play` or `icon_pause` |
-| `{title}`    | Title                              |
-| `{album}`    | Album name                         |
-| `{artist}`   | Artist name                        |
-| `{date}`     | Release date                       |
-| `{track}`    | Track number                       |
-| `{disc}`     | Disc number                        |
-| `{genre}`    | Genre                              |
-| `{duration}` | Duration in `mm:ss`                |
-| `{elapsed}`  | Time elapsed in `mm:ss`            |
+| Token        | Description                          |
+|--------------|--------------------------------------|
+| `{icon}`     | Either `icons.play` or `icons.pause` |
+| `{title}`    | Title                                |
+| `{album}`    | Album name                           |
+| `{artist}`   | Artist name                          |
+| `{date}`     | Release date                         |
+| `{track}`    | Track number                         |
+| `{disc}`     | Disc number                          |
+| `{genre}`    | Genre                                |
+| `{duration}` | Duration in `mm:ss`                  |
+| `{elapsed}`  | Time elapsed in `mm:ss`              |
 
 ## Styling
 
