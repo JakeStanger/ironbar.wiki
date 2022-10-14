@@ -92,10 +92,12 @@ left:
 
 ## Styling
 
-| Selector                  | Description              |
-|---------------------------|--------------------------|
-| `#launcher`               | Launcher widget box      |
-| `#launcher .item`         | App button               |
-| `#launcher .item.open`    | App button (open app)    |
-| `#launcher .item.focused` | App button (focused app) |
-| `#launcher .item.urgent`  | App button (urgent app)  |
+| Selector                      | Description              |
+|-------------------------------|--------------------------|
+| `#launcher`                   | Launcher widget box      |
+| `#launcher .item`             | App button               |
+| `#launcher .item.open`        | App button (open app)    |
+| `#launcher .item.focused`     | App button (focused app) |
+| `#launcher .item.urgent`      | App button (urgent app)  |
+| `#launcher-popup`             | Popup container          |
+| `#launcher-popup .popup-item` | Window button in popup   |
