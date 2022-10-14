@@ -87,7 +87,7 @@ Create a map/object called `monitors` inside the top-level object.
 Each of the map's keys should be an output name,
 and each value should be an object containing the bar config.
 
-To find your output names, run `swaymsg -t get_outputs | grep name`.
+To find your output names, run `wayland-info | grep wl_output -A1`.
 
 <details>
 <summary>JSON</summary>
@@ -164,7 +164,7 @@ Each of the map's keys should be an output name.
 If you want the screen to have multiple bars, use an array of bar config objects.
 If you want the screen to have a single bar, use an object.
 
-To find your output names, run `swaymsg -t get_outputs | grep name`.
+To find your output names, run `wayland-info | grep wl_output -A1`.
 
 <details>
 <summary>JSON</summary>
