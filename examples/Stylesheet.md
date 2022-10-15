@@ -16,7 +16,7 @@ The below example is a full stylesheet for all modules:
     background-color: #2d2d2d;
 }
 
-.container#right > * + * {
+.container#end > * + * {
     margin-left: 20px;
 }
 

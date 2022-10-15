@@ -21,7 +21,7 @@ and playback controls.
 
 ```json
 {
-  "left": [
+  "start": [
     {
       "type": "mpd",
       "format": "{icon} {title} / {artist}",
@@ -41,12 +41,12 @@ and playback controls.
 <summary>TOML</summary>
 
 ```toml
-[[left]]
+[[start]]
 type = "mpd"
 format = "{icon} {title} / {artist}"
 music_dir = "/home/jake/Music"
 
-[[left.icons]]
+[[start.icons]]
 play = ""
 pause = ""
 ```
@@ -57,7 +57,7 @@ pause = ""
 <summary>YAML</summary>
 
 ```yaml
-left:
+start:
   - type: "mpd"
     format: "{icon} {title} / {artist}"
     icons:
@@ -71,17 +71,17 @@ left:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
-  left = [
-    {
-      type = "mpd"
-      format = "{icon} {title} / {artist}"
-      icons.play = ""
-      icons.pause = ""
-      music_dir = "/home/jake/Music"
-    }
- ]
+    start = [
+        {
+            type = "mpd"
+            format = "{icon} {title} / {artist}"
+            icons.play = ""
+            icons.pause = ""
+            music_dir = "/home/jake/Music"
+        }
+        ]
 }
 ```
 

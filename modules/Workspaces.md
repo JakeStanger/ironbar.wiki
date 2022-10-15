@@ -18,7 +18,7 @@ Shows all current Sway workspaces. Clicking a workspace changes focus to it.
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "workspaces",
       "name_map": {
@@ -38,11 +38,11 @@ Shows all current Sway workspaces. Clicking a workspace changes focus to it.
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "workspaces"
 all_monitors = false
 
-[[right.name_map]]
+[[end.name_map]]
 1 = ""
 2 = ""
 3 = ""
@@ -55,7 +55,7 @@ all_monitors = false
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "workspaces"
     name_map:
       1: ""
@@ -71,7 +71,7 @@ right:
 
 ```
 {
-  right = [
+  end = [
     {
       type = "script"
       path = "/home/jake/.local/bin/phone-battery"

@@ -13,7 +13,7 @@ Displays a fully interactive icon tray using the KDE `libappindicator` protocol.
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "tray"
     }
@@ -27,7 +27,7 @@ Displays a fully interactive icon tray using the KDE `libappindicator` protocol.
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "tray"
 ```
 
@@ -37,7 +37,7 @@ type = "tray"
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "tray"
 ```
 
@@ -46,9 +46,9 @@ right:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
-  right = [
+  end = [
     { type = "tray" }
   ]
 }
@@ -58,7 +58,7 @@ right:
 
 ## Styling
 
-| Selector     | Description      |
-|--------------|------------------|
-| `#tray`      | Tray widget box  |
+| Selector      | Description      |
+|---------------|------------------|
+| `#tray`       | Tray widget box  |
 | `#tray .item` | Tray icon button |

@@ -9,7 +9,7 @@ and reduce config length when using multiple bars.
 
 ```json
 {
-  "left": [
+  "start": [
     {
       "all_monitors": false,
       "name_map": {
@@ -33,7 +33,7 @@ and reduce config length when using multiple bars.
       "type": "launcher"
     }
   ],
-  "right": [
+  "end": [
     {
       "music_dir": "/home/jake/Music",
       "type": "mpd"
@@ -66,18 +66,18 @@ and reduce config length when using multiple bars.
 <summary>TOML</summary>
 
 ```toml
-[[left]]
+[[start]]
 all_monitors = false
 type = 'workspaces'
 
-[left.name_map]
+[start.name_map]
 1 = 'ﭮ'
 2 = ''
 3 = ''
 Code = ''
 Games = ''
 
-[[left]]
+[[start]]
 icon_theme = 'Paper'
 show_icons = true
 show_names = false
@@ -88,26 +88,26 @@ favorites = [
     'Steam',
 ]
 
-[[right]]
+[[end]]
 music_dir = '/home/jake/Music'
 type = 'mpd'
 
-[[right]]
+[[end]]
 host = 'chloe:6600'
 type = 'mpd'
 
-[[right]]
+[[end]]
 path = '/home/jake/bin/phone-battery'
 type = 'script'
 
-[[right]]
+[[end]]
 type = 'sys-info'
 format = [
     '{cpu-percent}% ',
     '{memory-percent}% ',
 ]
 
-[[right]]
+[[end]]
 type = 'clock'
 ```
 
@@ -118,7 +118,7 @@ type = 'clock'
 
 ```yaml
 ---
-left:
+start:
   - all_monitors: false
     name_map:
       "1": ﭮ
@@ -135,7 +135,7 @@ left:
     show_icons: true
     show_names: false
     type: launcher
-right:
+end:
   - music_dir: /home/jake/Music
     type: mpd
   - host: "chloe:6600"
@@ -181,22 +181,22 @@ let {
     $sys_info = {
         type = "sys-info"
         format = ["{cpu-percent}% " "{memory-percent}% "]
-    }
+}
 
-    $tray = { type = "tray" }
-    $clock = { type = "clock" }
+$tray = { type = "tray" }
+$clock = { type = "clock" }
 
-    $phone_battery = {
-        type = "script"
-        path = "/home/jake/bin/phone-battery"
-    }
+$phone_battery = {
+type = "script"
+path = "/home/jake/bin/phone-battery"
+}
 
-    $left = [ $workspaces $launcher ]
-    $right = [ $mpd_local $mpd_server $phone_battery $sys_info $clock ]
+$start = [ $workspaces $launcher ]
+$end = [ $mpd_local $mpd_server $phone_battery $sys_info $clock ]
 }
 in {
-    left = $left 
-    right = $right
+start = $start
+end = $end
 }
 ```
 </details>

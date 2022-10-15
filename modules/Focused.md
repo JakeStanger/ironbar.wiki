@@ -19,7 +19,7 @@ Displays the title and/or icon of the currently focused window.
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "focused",
       "show_icon": true,
@@ -38,7 +38,7 @@ Displays the title and/or icon of the currently focused window.
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "focused"
 show_icon = true
 show_title = true
@@ -52,7 +52,7 @@ icon_theme = "Paper"
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "focused"
     show_icon: true
     show_title: true
@@ -65,17 +65,17 @@ right:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
-  right = [
-    {
-      type = "focused"
-      show_icon = true
-      show_title = true
-      icon_size = 32
-      icon_theme = "Paper"
-    }
-  ]
+    end = [
+        {
+            type = "focused"
+            show_icon = true
+            show_title = true
+            icon_size = 32
+            icon_theme = "Paper"
+        }
+        ]
 }
 ```
 

@@ -17,7 +17,7 @@ Separating information across several labels allows for styling each one indepen
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "sys-info",
       "format": ["{cpu-percent}% ", "{memory-percent}% "]
@@ -32,7 +32,7 @@ Separating information across several labels allows for styling each one indepen
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "sys-info"
 format = ["{cpu-percent}% ", "{memory-percent}% "]
 ```
@@ -43,7 +43,7 @@ format = ["{cpu-percent}% ", "{memory-percent}% "]
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "sys-info"
     format: ["{cpu-percent}% ", "{memory-percent}% "]
 ```
@@ -53,9 +53,9 @@ right:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
-  right = [
+  end = [
     {
       type = "sys-info"
       format = ["{cpu-percent}% " "{memory-percent}% "]

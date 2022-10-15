@@ -17,7 +17,7 @@ Clicking on the widget opens a popup with the time and a calendar.
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "clock",
       "format": "%d/%m/%Y %H:%M"
@@ -33,7 +33,7 @@ Clicking on the widget opens a popup with the time and a calendar.
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "clock"
 format = "%d/%m/%Y %H:%M"
 ```
@@ -44,7 +44,7 @@ format = "%d/%m/%Y %H:%M"
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "clock"
     format: "%d/%m/%Y %H:%M"
 ```
@@ -56,7 +56,7 @@ right:
 
 ```
 {
-  right = [
+  end = [
     {
       type = "clock"
       format = "%d/%m/%Y %H:%M"

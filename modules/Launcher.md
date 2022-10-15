@@ -21,7 +21,7 @@ Optionally displays a launchable set of favourites.
 
 ```json
 {
-  "left": [
+  "start": [
     {
       "type": "launcher",
       "favourites": [
@@ -44,7 +44,7 @@ Optionally displays a launchable set of favourites.
 <summary>TOML</summary>
 
 ```toml
-[[left]]
+[[start]]
 type = "launcher"
 favorites = ["firefox", "discord"]
 show_names = false
@@ -58,7 +58,7 @@ icon_theme = "Paper"
 <summary>YAML</summary>
 
 ```yaml
-left:
+start:
   - type: "launcher"
     favorites:
       - firefox
@@ -75,7 +75,7 @@ left:
 
 ```
 {
-  left = [
+  start = [
     {
       type = "launcher"
       favorites = ["firefox" "discord"]

@@ -15,7 +15,7 @@ Supports pango markup.
 
 ```json
 {
-  "right": [
+  "end": [
     {
       "type": "script",
       "path": "/home/jake/.local/bin/phone-battery",
@@ -32,7 +32,7 @@ Supports pango markup.
 <summary>TOML</summary>
 
 ```toml
-[[right]]
+[[end]]
 type = "script"
 path = "/home/jake/.local/bin/phone-battery"
 interval = 5000
@@ -44,7 +44,7 @@ interval = 5000
 <summary>YAML</summary>
 
 ```yaml
-right:
+end:
   - type: "script"
     path: "/home/jake/.local/bin/phone-battery"
     interval : 5000
@@ -55,15 +55,15 @@ right:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
-  right = [
-    {
-      type = "script"
-      path = "/home/jake/.local/bin/phone-battery"
-      interval = 5000
-    }
-  ]
+    end = [
+        {
+            type = "script"
+            path = "/home/jake/.local/bin/phone-battery"
+            interval = 5000
+        }
+        ]
 }
 ```
 

@@ -32,9 +32,9 @@ Place the bar config inside the top-level object. This is automatically applied 
 {
   "position": "bottom",
   "height": 42,
-  "left": [],
+  "start": [],
   "center": [],
-  "right": []
+  "end": []
 }
 ```
 
@@ -46,9 +46,9 @@ Place the bar config inside the top-level object. This is automatically applied 
 ```toml
 position = "bottom"
 height = 42
-left = []
+start = []
 center = []
-right = []
+end = []
 ```
 
 </details>
@@ -59,9 +59,9 @@ right = []
 ```yaml
 position: "bottom"
 height: 42
-left: [ ]
+start: [ ]
 center: [ ]
-right: [ ]
+end: [ ]
 ```
 
 </details>
@@ -73,9 +73,9 @@ right: [ ]
 {
   position = "bottom"
   height = 42
-  left = []
+  start = []
   center = []
-  right = []
+  end = []
 }
 ```
 
@@ -96,12 +96,12 @@ To find your output names, run `wayland-info | grep wl_output -A1`.
 {
   "monitors": {
     "DP-1": {
-      "left": []
+      "start": []
     },
     "DP-2": {
       "position": "bottom",
       "height": 30,
-      "left": []
+      "start": []
     }
   }
 }
@@ -116,12 +116,12 @@ To find your output names, run `wayland-info | grep wl_output -A1`.
 [monitors]
 
 [monitors.DP-1]
-left = []
+start = []
 
 [monitors.DP-2]
 position = "bottom"
 height = 30
-left = []
+start = []
 ```
 
 </details>
@@ -132,11 +132,11 @@ left = []
 ```yaml
 monitors:
   DP-1:
-    left: [ ]
+    start: [ ]
   DP-2:
     position: "bottom"
     height: 30
-    left: [ ]
+    start: [ ]
 ```
 
 </details>
@@ -146,11 +146,11 @@ monitors:
 
 ```
 {
-  monitors.DP-1.left = []
+  monitors.DP-1.start = []
   monitors.DP-2 = {
     position = "bottom"
     height = 30
-    left = []
+    start = []
   }
 }
 ```
@@ -174,17 +174,17 @@ To find your output names, run `wayland-info | grep wl_output -A1`.
   "monitors": {
     "DP-1": [
       {
-        "left": []
+        "start": []
       },
       {
         "position": "top",
-        "left": []
+        "start": []
       }
     ],
     "DP-2": {
       "position": "bottom",
       "height": 30,
-      "left": []
+      "start": []
     }
   }
 }
@@ -199,16 +199,16 @@ To find your output names, run `wayland-info | grep wl_output -A1`.
 [monitors]
 
 [[monitors.DP-1]]
-left = []
+start = []
 
 [[monitors.DP-2]]
 position = "top"
-left = []
+start = []
 
 [monitors.DP-2]
 position = "bottom"
 height = 30
-left = []
+start = []
 ```
 
 </details>
@@ -219,13 +219,13 @@ left = []
 ```yaml
 monitors:
   DP-1:
-    - left: [ ]
+    - start: [ ]
     - position: "top"
-      left: [ ]
+      start: [ ]
   DP-2:
     position: "bottom"
     height: 30
-    left: [ ]
+    start: [ ]
 ```
 
 </details>
@@ -236,13 +236,13 @@ monitors:
 ```
 {
   monitors.DP-1 = [
-    { "left" = [] }
-    { position = "top" left = [] }
+    { start = [] }
+    { position = "top" start = [] }
   ]
   monitors.DP-2 = {
     position = "bottom"
     height = 30
-    left = []
+    start = []
   }
 }
 ```
@@ -256,12 +256,12 @@ Once you have the basic config structure set up, it's time to actually configure
 The following table describes each of the top-level bar config options. 
 For details on available modules and each of their config options, check the sidebar.
 
-| Name       | Type                              | Default   | Description                                                                 |
-|------------|-----------------------------------|-----------|-----------------------------------------------------------------------------|
-| `position` | `top` or `bottom`                 | `bottom`  | The bar's position on screen.                                               |
-| `height`   | `integer`                         | `42`      | The bar's height in pixels.                                                 |
-| `left`     | `Module[]`                        | `[]`      | Array of left modules.                                                      |
-| `center`   | `Module[]`                        | `[]`      | Array of center modules.                                                    |
-| `right`    | `Module[]`                        | `[]`      | Array of right modules.                                                     |
+| Name       | Type                                  | Default   | Description                       |
+|------------|---------------------------------------|-----------|-----------------------------------|
+| `position` | `top` or `bottom` or `left` or `right | `bottom`  | The bar's position on screen.     |
+| `height`   | `integer`                             | `42`      | The bar's height in pixels.       |
+| `start`    | `Module[]`                            | `[]`      | Array of left or top modules.     |
+| `center`   | `Module[]`                            | `[]`      | Array of center modules.          |
+| `end`      | `Module[]`                            | `[]`      | Array of right or bottom modules. |
 
 Check [here](config) for an example config file for a fully configured bar in each format.
