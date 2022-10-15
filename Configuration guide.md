@@ -256,12 +256,13 @@ Once you have the basic config structure set up, it's time to actually configure
 The following table describes each of the top-level bar config options. 
 For details on available modules and each of their config options, check the sidebar.
 
-| Name       | Type                                  | Default   | Description                       |
-|------------|---------------------------------------|-----------|-----------------------------------|
-| `position` | `top` or `bottom` or `left` or `right | `bottom`  | The bar's position on screen.     |
-| `height`   | `integer`                             | `42`      | The bar's height in pixels.       |
-| `start`    | `Module[]`                            | `[]`      | Array of left or top modules.     |
-| `center`   | `Module[]`                            | `[]`      | Array of center modules.          |
-| `end`      | `Module[]`                            | `[]`      | Array of right or bottom modules. |
+| Name              | Type                                   | Default  | Description                                                                             |
+|-------------------|----------------------------------------|----------|-----------------------------------------------------------------------------------------|
+| `position`        | `top` or `bottom` or `left` or `right` | `bottom` | The bar's position on screen.                                                           |
+| `anchor_to_edges` | `boolean`                              | `false`  | Whether to anchor the bar to the edges of the screen. Setting to false centres the bar. |
+| `height`          | `integer`                              | `42`     | The bar's height in pixels.                                                             |
+| `start`           | `Module[]`                             | `[]`     | Array of left or top modules.                                                           |
+| `center`          | `Module[]`                             | `[]`     | Array of center modules.                                                                |
+| `end`             | `Module[]`                             | `[]`     | Array of right or bottom modules.                                                       |
 
 Check [here](config) for an example config file for a fully configured bar in each format.
