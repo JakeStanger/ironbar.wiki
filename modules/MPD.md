@@ -73,15 +73,15 @@ start:
 
 ```corn
 {
-    start = [
-        {
-            type = "mpd"
-            format = "{icon} {title} / {artist}"
-            icons.play = ""
-            icons.pause = ""
-            music_dir = "/home/jake/Music"
-        }
-        ]
+  start = [
+    {
+      type = "mpd"
+      format = "{icon} {title} / {artist}"
+      icons.play = ""
+      icons.pause = ""
+      music_dir = "/home/jake/Music"
+    }
+  ]
 }
 ```
 

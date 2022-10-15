@@ -67,15 +67,15 @@ end:
 
 ```corn
 {
-    end = [
-        {
-            type = "focused"
-            show_icon = true
-            show_title = true
-            icon_size = 32
-            icon_theme = "Paper"
-        }
-        ]
+  end = [
+    {
+      type = "focused"
+      show_icon = true
+      show_title = true
+      icon_size = 32
+      icon_theme = "Paper"
+    }
+  ]
 }
 ```
 

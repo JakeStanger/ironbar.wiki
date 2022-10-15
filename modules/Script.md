@@ -57,13 +57,13 @@ end:
 
 ```corn
 {
-    end = [
-        {
-            type = "script"
-            path = "/home/jake/.local/bin/phone-battery"
-            interval = 5000
-        }
-        ]
+  end = [
+    {
+      type = "script"
+      path = "/home/jake/.local/bin/phone-battery"
+      interval = 5000
+    }
+  ]
 }
 ```
 

@@ -73,7 +73,7 @@ start:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
   start = [
     {

@@ -181,22 +181,22 @@ let {
     $sys_info = {
         type = "sys-info"
         format = ["{cpu-percent}% " "{memory-percent}% "]
-}
+    }
 
-$tray = { type = "tray" }
-$clock = { type = "clock" }
-
-$phone_battery = {
-type = "script"
-path = "/home/jake/bin/phone-battery"
-}
-
-$start = [ $workspaces $launcher ]
-$end = [ $mpd_local $mpd_server $phone_battery $sys_info $clock ]
+    $tray = { type = "tray" }
+    $clock = { type = "clock" }
+    
+    $phone_battery = {
+    type = "script"
+    path = "/home/jake/bin/phone-battery"
+    }
+    
+    $start = [ $workspaces $launcher ]
+    $end = [ $mpd_local $mpd_server $phone_battery $sys_info $clock ]
 }
 in {
-start = $start
-end = $end
+    start = $start
+    end = $end
 }
 ```
 </details>

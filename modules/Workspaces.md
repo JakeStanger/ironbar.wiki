@@ -69,7 +69,7 @@ end:
 <details>
 <summary>Corn</summary>
 
-```
+```corn
 {
   end = [
     {
