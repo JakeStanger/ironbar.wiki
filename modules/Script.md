@@ -1,5 +1,5 @@
 Executes a script and shows the result of `stdout` on a label.
-Supports pango markup.
+Pango markup is supported.
 
 ## Configuration
 
