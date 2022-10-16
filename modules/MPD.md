@@ -8,13 +8,14 @@ and playback controls.
 
 > Type: `mpd`
 
-|               | Type     | Default                      | Description                                                           |
-|---------------|----------|------------------------------|-----------------------------------------------------------------------|
-| `host`        | `string` | `localhost:6600`             | TCP or Unix socket for the MPD server.                                |
-| `format`      | `string` | `{icon} {title} / {artist}`  | Format string for the widget. More info below.                        |
-| `icons.play`  | `string` | ``                          | Icon to show when playing.                                            |
-| `icons.pause` | `string` | ``                          | Icon to show when paused.                                             |
-| `music_dir`   | `string` | `$HOME/Music`                | Path to MPD server's music directory on disc. Required for album art. |
+|                | Type     | Default                     | Description                                                           |
+|----------------|----------|-----------------------------|-----------------------------------------------------------------------|
+| `host`         | `string` | `localhost:6600`            | TCP or Unix socket for the MPD server.                                |
+| `format`       | `string` | `{icon} {title} / {artist}` | Format string for the widget. More info below.                        |
+| `icons.play`   | `string` | ``                         | Icon to show when playing.                                            |
+| `icons.pause`  | `string` | ``                         | Icon to show when paused.                                             |
+| `icons.volume` | `string` | `墳`                         | Icon to show under popup volume slider.                               |
+| `music_dir`    | `string` | `$HOME/Music`               | Path to MPD server's music directory on disc. Required for album art. |
 
 <details>
 <summary>JSON</summary>
@@ -125,3 +126,6 @@ and will be replaced with values from the currently playing track:
 | `#popup-mpd #controls #btn-prev`       | Previous button inside popup box         |
 | `#popup-mpd #controls #btn-play-pause` | Play/pause button inside popup box       |
 | `#popup-mpd #controls #btn-next`       | Next button inside popup box             |
+| `#popup-mpd #volume`                   | Volume container inside popup box        |
+| `#popup-mpd #volume #slider`           | Volume slider popup box                  |
+| `#popup-mpd #volume .icon`             | Volume icon label inside popup box       |
