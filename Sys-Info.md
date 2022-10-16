@@ -3,7 +3,8 @@ Displays one or more labels containing system information.
 Separating information across several labels allows for styling each one independently. 
 Pango markup is supported.
 
-![Screenshot showing sysinfo widget with cpu and memory percentages, both using custom icons.](https://user-images.githubusercontent.com/5057870/184540105-d3a89f32-46a5-4968-916f-a7968de86bc5.png)
+![Screenshot showing sys-info module with widgets for all of the types of formatting tokens](https://user-images.githubusercontent.com/5057870/196059090-4056d083-69f0-4e6f-9673-9e35dc29d9f0.png)
+
 
 ## Configuration
 
