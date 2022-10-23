@@ -11,6 +11,7 @@
 # Modules
 
 - [Clock](clock)
+- [Custom](custom)
 - [Focused](focused)
 - [Launcher](launcher)
 - [MPD](mpd)
