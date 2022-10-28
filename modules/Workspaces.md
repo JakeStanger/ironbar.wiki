@@ -73,9 +73,10 @@ end:
 {
   end = [
     {
-      type = "script"
-      path = "/home/jake/.local/bin/phone-battery"
-      interval = 5000
+      type = "workspaces",
+      name_map.1 = ""
+      name_map.2 = ""
+      name_map.3 = ""
       all_monitors = false
     }
   ]
