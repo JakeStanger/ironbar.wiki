@@ -16,6 +16,6 @@
 - [Launcher](launcher)
 - [MPD](mpd)
 - [Script](script)
-- [Sysinfo](sysinfo)
+- [Sys-info](sys-info)
 - [Tray](tray)
 - [Workspaces](workspaces)
