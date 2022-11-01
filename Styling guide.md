@@ -12,6 +12,7 @@ Information on styling individual modules can be found on their pages in the sid
 
 | Selector       | Description                               |
 |----------------|-------------------------------------------|
+| `.background`  | Top-level window                          |
 | `#bar`         | Bar root box                              |
 | `#bar #start`  | Bar left or top modules container box     |
 | `#bar #center` | Bar center modules container box          |
