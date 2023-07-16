@@ -35,7 +35,7 @@ The full spec can be found below.
 
 ## Libraries
 
-- [Luajit](https://github.com/A-Cloud-Ninja/ironbar-ipc-luajit) - Maintained by [@A-Cloud-Nina](https://github.com/A-Cloud-Ninja)
+- [Luajit](https://github.com/A-Cloud-Ninja/ironbar-ipc-luajit) - Maintained by [@A-Cloud-Ninja](https://github.com/A-Cloud-Ninja)
 
 ## Commands
 
