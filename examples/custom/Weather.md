@@ -389,20 +389,30 @@ Run the following script on a timer. Ensure to fill out your city name.
 ```js
 #!/usr/bin/env zx
 
-const location = "YOUR CITY HERE";
+const location = "Canterbury";
 
  // JS uses Sunday as first day
-const weekday = ["Sunday", "Monday", "Tuesday", "Wednesday"," Thursday", "Friday", "Saturday"];
+const weekday = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 
-// -- bar logic --
+// bar logic
 
-const data = await fetch(`https://wttr.in/${location}?format=%25c%20%25t%7C%25m%20%25t%7C%25s`)
+
+const data = await fetch(`https://wttr.in/${location}?format=%c %t|%m %t|%S|%s`)
   .then(r => r.text());
 
-const [day, night, sunset] = data.replaceAll("+", "").split("|");
+// const data = await fetch(`https://wttr.in/${location}?format=%25c%20%25t%7C%25m%20%25t%7C%25s`)
+//  .then(r => r.text());
+
+const [day, night, sunrise, sunset] = data.replaceAll("+", "").split("|");
+const [sunriseH, sunriseM, sunriseS] = sunrise.split(":");
 const [sunsetH, sunsetM, sunsetS] = sunset.split(":");
 
 const currentTime = new Date();
+
+const sunriseTime = new Date(currentTime);
+sunriseTime.setHours(sunriseH);
+sunriseTime.setMinutes(sunriseM);
+sunriseTime.setSeconds(sunriseS);
 
 const sunsetTime = new Date(currentTime);
 sunsetTime.setHours(sunsetH);
@@ -410,11 +420,11 @@ sunsetTime.setMinutes(sunsetM);
 sunsetTime.setSeconds(sunsetS);
 
 let value = day;
-if(currentTime > sunsetTime) value = night;
+if(currentTime < sunriseTime || currentTime > sunsetTime) value = night;
 
 await $`ironbar set weather_current ${value}`;
 
-// -- popup logic --
+// popup logic
 
 const forecast = await fetch(`https://wttr.in/${location}?format=j1`).then(r => r.json());
 
