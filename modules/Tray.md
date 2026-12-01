@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Displays a fully interactive icon tray using the KDE `libappindicator` and `com.canonical.dbusmenu` protocols.
 
 ![Screenshot showing icon tray widget](https://f.jstanger.dev/github/ironbar/modules/tray.png)

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 A Lua script to add a `.warning` class to the sysinfo module's CPU metre
 when CPU usage crosses a threshold.
 

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Allows you to compose custom modules consisting of multiple modules and widgets, including popups. 
 Labels can display dynamic content from scripts, and buttons can interact with the bar or execute commands on click.
 

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Ironbar is capable of loading images from multiple sources. 
 In any situation where an option takes text or an icon, 
 you can use a string in any of the following formats, and it will automatically be detected as an image:

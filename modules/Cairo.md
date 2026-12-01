@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Allows you to render custom content using the Lua and the Cairo drawing library.
 This is an advanced feature which provides a powerful escape hatch, allowing you to fetch data and render anything
 using an embedded scripting environment.

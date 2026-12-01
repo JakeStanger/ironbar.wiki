@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Ironbar ships with no styles by default, so will fall back to the default GTK styles.
 
 To style the bar, create a file at `~/.config/ironbar/style.css`. This default path can be overridden by using the `IRONBAR_CSS` environment variable.

@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Creates an inline bar chart of CPU usage per core
 
 ![CPU Graph](https://f.jstanger.dev/github/ironbar/cario-cpu-graph.png)

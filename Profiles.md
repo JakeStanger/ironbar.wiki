@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Some modules support a `profiles` configuration option, which utilises the standardised configuration profiles system.
 This allows a subset of the module's configuration options to be overwritten depending on a defined value.
 The value is related to the module's state, and is normally a number of some sort. 

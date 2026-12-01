@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Ironbar is made of the primary `ironbar` crate, which contains the bulk of the implementation,
 as well as several helper crates. These are as follows:
 

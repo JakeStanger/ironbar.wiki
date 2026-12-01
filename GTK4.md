@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Ironbar now runs on GTK 4. While the migration should be fairly seamless, this does bring some important differences.
 
 This guide aims to be as comprehensive as it reasonably can be, and will be updated if more notable differences arise.

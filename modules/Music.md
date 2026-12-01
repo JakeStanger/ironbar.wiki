@@ -1,3 +1,7 @@
+> [!WARNING]
+> This wiki is no longer maintained, as of 01/12/2026 (`31b851b4f9d75015a25aa051cbab2eee154891b0`).
+> Please use <https://ironb.ar> for documentation on the latest commits and previous versions.
+
 Displays currently playing song from your music player.
 This module supports both MPRIS players and MPD servers.
 Clicking on the widget opens a popout displaying info about the current song, album art
